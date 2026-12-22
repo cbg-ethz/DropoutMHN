@@ -1,0 +1,5 @@
+include LICENSE README.md requirements-tested.txt
+include run_dmhn.py plot_dmhn.py
+recursive-include mhn *.pxd *.pyx *.cu *.cuh
+recursive-include test *.py
+global-exclude *.pyc *.nbc *.nbi *.npz .DS_Store

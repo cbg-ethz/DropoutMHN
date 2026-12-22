@@ -1,0 +1,13 @@
+# Direct dependency versions tested on Linux with CPython 3.12.
+# Optional constraints for python -m pip install -c requirements-tested.txt -e '.[all]'
+numpy==2.3.5
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.10.9
+pillow==13.0.0
+arviz==1.2.0
+arviz-stats==1.2.0
+numba==0.65.1
+llvmlite==0.47.0
+tqdm==4.70.2
+pytest==9.2.0
